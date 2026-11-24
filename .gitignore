@@ -1,0 +1,26 @@
+# Binarios e objetos compilados
+df_engine/bin/*
+df_engine/build/
+bin/
+build/
+*.o
+*.obj
+*.exe
+*.out
+
+# Excecoes para os binarios pre-compilados entregues em df_engine/bin/
+!df_engine/bin/
+!df_engine/bin/df_engine
+!df_engine/bin/df_engine.exe
+
+# Arquivos de saida de teste
+output/
+df_engine/saida_*.txt
+saida_*.txt
+
+# Arquivos de sistema e editores
+.DS_Store
+Thumbs.db
+*.swp
+*~
+

@@ -1,0 +1,29 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug DF Engine (GDB Linux/MinGW)",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/df_engine/bin/df_engine",
+      "windows": {
+        "program": "${workspaceFolder}/df_engine/bin/df_engine.exe"
+      },
+      "args": ["examples/grafo.txt", "output/saida_debug.txt"],
+      "stopAtEntry": false,
+      "cwd": "${workspaceFolder}",
+      "environment": [],
+      "externalConsole": false,
+      "MIMode": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ],
+      "preLaunchTask": "Build DF Engine (Make)"
+    }
+  ]
+}
+

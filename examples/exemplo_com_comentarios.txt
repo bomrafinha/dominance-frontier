@@ -1,0 +1,8 @@
+4    ( o grafo contem 4 nodos)
+
+1  (predecessor do nodo 2)
+
+2 3 (predecessores do nodo 3)
+
+3 (predecessor do nodo 4)
+

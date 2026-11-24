@@ -1,0 +1,59 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build DF Engine (Make)",
+      "type": "shell",
+      "command": "make",
+      "windows": {
+        "command": "mingw32-make"
+      },
+      "options": {
+        "cwd": "${workspaceFolder}/df_engine"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "Run DF Engine (grafo.txt)",
+      "type": "shell",
+      "command": "./df_engine/bin/df_engine examples/grafo.txt output/grafo.txt",
+      "windows": {
+        "command": ".\\df_engine\\bin\\df_engine.exe examples\\grafo.txt output\\grafo.txt"
+      },
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "dependsOn": ["Build DF Engine (Make)"],
+      "problemMatcher": []
+    },
+    {
+      "label": "Clean DF Engine",
+      "type": "shell",
+      "command": "make clean",
+      "windows": {
+        "command": "mingw32-make clean"
+      },
+      "options": {
+        "cwd": "${workspaceFolder}/df_engine"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "Build DF Engine (CMake)",
+      "type": "shell",
+      "command": "cmake -B build -S . && cmake --build build",
+      "options": {
+        "cwd": "${workspaceFolder}/df_engine"
+      },
+      "group": {
+        "kind": "build"
+      },
+      "problemMatcher": ["$gcc"]
+    }
+  ]
+}
+
